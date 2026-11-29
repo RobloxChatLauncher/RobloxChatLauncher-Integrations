@@ -108,7 +108,7 @@ jobs:
 
       # Cosign
       - name: Install Cosign
-        uses: sigstore/cosign-installer@v4.1.2
+        uses: sigstore/cosign-installer@v4.1.4
 
       # ---------------------------
       # Build & validate integrations
